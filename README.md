@@ -2,7 +2,7 @@
 # 🚀 Product Creation Stack
 
 
-I create products from idea to publication through code, design, UI/UX AI, publishing, and storytelling.
+I create products from idea to publication through code, UI/UX design, AI, publishing, and storytelling.
 
 This is my learning roadmap.
 
