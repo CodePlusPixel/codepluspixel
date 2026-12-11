@@ -2,7 +2,7 @@
 
 <br>
 
-# 🧩 Product Creation Stack
+# 🚀 Product Creation Stack
 
 
 I create products from idea to publication through code, UI/UX design, AI, storytelling, and book publishing.
@@ -19,7 +19,7 @@ This is my learning roadmap.
 
 <br>
 
-# 🚀 CURRENTLY BUILDING
+# 🧩 Currently Building
 
 ### 01 — PUBLISHING
 
