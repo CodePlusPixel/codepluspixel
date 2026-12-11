@@ -23,7 +23,7 @@ This is my learning roadmap.
 
 ### 01 — PUBLISHING
 
-Children's Books · Illustrated Editions · Editorial Projects
+Children's Books · Illustrated Editions · Editorial Projects · Marketing
 
 The Adventures of Thomas Cartwright — Historical Detective Fiction Series
 
