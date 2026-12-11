@@ -2,7 +2,7 @@
 
 <br>
 
-# 🚀 Product Creation Stack
+# 🧩 Product Creation Stack
 
 
 I create products from idea to publication through code, UI/UX design, AI, storytelling, and book publishing.
@@ -48,7 +48,7 @@ LLM Applications · AI Agents · Agentic Workflows · API Integrations · Automa
 <br>
 
 
-# TECH STACK
+# 💻 TECH STACK
 
 <br>
 <br>
