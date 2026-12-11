@@ -29,17 +29,17 @@ The Adventures of Thomas Cartwright — Historical Detective Fiction Series
 
 ### 02 — DIGITAL PRODUCTS
 
-#### Flying Sandal Digital Platform
+### Flying Sandal Digital Platform
 
 Publishing Company Website · Mobile App · UX/UI · Web Development
 
-#### Mr Nose — Perfume Adviser
+### Mr Nose — Perfume Adviser
 
 Web App · Mobile App · Product Design · UX/UI
 
 ### 03 — AI DEVELOPMENT
 
-#### AI Assistants & Agents for Publishing Workflows
+### AI Assistants & Agents for Publishing Workflows
 
 LLM Applications · AI Agents · Agentic Workflows · API Integrations · Automation
 
