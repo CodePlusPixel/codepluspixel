@@ -6,11 +6,16 @@ I create products from idea to publication through code, UI/UX design, AI, book 
 
 This is my learning roadmap.
 
-### 🎯 2026 FOCUS
+### 🎯 2027 FOCUS
 
+🔹 Book Publishing
 🔹 Software Development
 🔹 AI Engineering
-🔹 Book Publishing
+
+
+<br>
+<br>
+<br>
 
 
 ---
