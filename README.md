@@ -9,7 +9,9 @@ This is my learning roadmap.
 ### 🎯 2027 FOCUS
 
 🔹 Book Publishing
+
 🔹 Software Development
+
 🔹 AI Engineering
 
 
