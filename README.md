@@ -11,10 +11,59 @@ This is my learning roadmap.
 🔹 Software Development
 🔹 AI Engineering
 🔹 Book Publishing
-     
 
 
 ---
+
+     
+# 🧩 Product Design & Development 
+
+Turning ideas into products, from research and design through implementation.
+
+## Planning & Collaboration
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Miro](https://img.shields.io/badge/Miro-050038?style=for-the-badge&logo=miro&logoColor=yellow)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
+
+
+## UI/UX Design
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Maze](https://img.shields.io/badge/Maze-000000?style=for-the-badge)
+
+ 
+
+
+
+## Visual Design
+
+![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![Procreate](https://img.shields.io/badge/Procreate-000000?style=for-the-badge)
+
+  
+
+
+## Motion Design
+
+![Adobe After Effects](https://img.shields.io/badge/Adobe_After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=gsap&logoColor=black)
+![Lottie](https://img.shields.io/badge/Lottie-00DDB3?style=for-the-badge&logoColor=white)
+![Rive](https://img.shields.io/badge/Rive-1D1D1D?style=for-the-badge&logo=rive&logoColor=white)
+
+
+  
+  
+
+## Product Launch & Distribution
+
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+
+
+---
+
 
 # 💻 Software Development
 
@@ -90,53 +139,7 @@ Building AI-powered applications, automations, and agent workflows.
 
 ---
 
-# 🧩 Product Design & Development 
 
-Turning ideas into products, from research and design through implementation.
-
-## Planning & Collaboration
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-050038?style=for-the-badge&logo=miro&logoColor=yellow)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-
-
-## UI/UX Design
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Maze](https://img.shields.io/badge/Maze-000000?style=for-the-badge)
-
- 
-
-
-
-## Visual Design
-
-![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Procreate](https://img.shields.io/badge/Procreate-000000?style=for-the-badge)
-
-  
-
-
-## Motion Design
-
-![Adobe After Effects](https://img.shields.io/badge/Adobe_After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=gsap&logoColor=black)
-![Lottie](https://img.shields.io/badge/Lottie-00DDB3?style=for-the-badge&logoColor=white)
-![Rive](https://img.shields.io/badge/Rive-1D1D1D?style=for-the-badge&logo=rive&logoColor=white)
-
-
-  
-  
-
-## Product Launch & Distribution
-
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-
-
----
 
 # 📚 Publishing
 
