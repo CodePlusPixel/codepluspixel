@@ -19,7 +19,7 @@ This is my learning roadmap.
 
 <br>
 
-## ✦ CURRENTLY BUILDING
+# 🚀 CURRENTLY BUILDING
 
 ### 01 — PUBLISHING
 
