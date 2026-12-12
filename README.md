@@ -49,11 +49,6 @@ LLM Applications · AI Agents · Agentic Workflows · API Integrations · Automa
 
 
 # 💻 TECH STACK
-
-<br>
-<br>
-
----
      
 # 🧩 Product Design & Development 
 
