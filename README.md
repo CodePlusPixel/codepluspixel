@@ -4,7 +4,7 @@
 
 # 🚀 Product Creation Stack
 
-I’m learning and building across product design, software development, AI, and publishing - turning ideas into books, digital products, and creative ventures.
+I’m learning and building across product design, UX, software development, AI, and publishing - turning ideas into books, digital products, and creative ventures.
 
 From concept to publication, I bring together code, UI/UX design, AI, storytelling, and publishing.
 
