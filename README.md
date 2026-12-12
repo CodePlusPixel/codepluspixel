@@ -19,29 +19,29 @@ This is my learning roadmap.
 
 <br>
 
-# 🧩 Currently Building
+# 🧩 Projects In Development
 
 ### 01 — PUBLISHING
 
-Children's Books · Illustrated Editions · Editorial Projects · Marketing
+### Flying Sandal
+Children's Publishing · Illustrated Editions · Editorial Projects · Digital Publishing · Marketing
 
-The Adventures of Thomas Cartwright — Historical Detective Fiction Series
+### The Adventures of Thomas Cartwright
+Historical Detective Fiction Series
 
 ### 02 — DIGITAL PRODUCTS
 
 ### Flying Sandal Digital Platform
-
-Publishing Company Website · Mobile App · UX/UI · Web Development
+Website · Mobile App · Product Design · UX/UI · Development
 
 ### Mr Nose — Perfume Adviser
-
-Web App · Mobile App · Product Design · UX/UI
+Web App · Mobile App · Product Design · UX/UI · Development
 
 ### 03 — AI DEVELOPMENT
 
 ### AI Assistants & Agents for Publishing Workflows
-
 LLM Applications · AI Agents · Agentic Workflows · API Integrations · Automation
+
 
 <br>
 <br>
