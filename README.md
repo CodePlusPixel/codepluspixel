@@ -4,15 +4,12 @@
 
 # 🚀 Product Creation Stack
 
-I’m learning and building across product design, UX, software development, AI, and publishing - turning ideas into books, digital products, and creative ventures.
-
-From concept to publication, I bring together code, UI/UX design, AI, storytelling, and publishing.
-
+I’m learning and building across product design, UX, software development, AI, storytelling, and publishing - turning ideas into books, digital products, and creative ventures.
 
 
 ### 🎯 2027 FOCUS
 
-🔹 Book Publishing
+🔹 Publishing
 
 🔹 Software Development
 
