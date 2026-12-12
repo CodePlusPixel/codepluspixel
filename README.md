@@ -4,10 +4,11 @@
 
 # 🚀 Product Creation Stack
 
+I’m learning and building across product design, software development, AI, and publishing - turning ideas into books, digital products, and creative ventures.
 
-I create products from idea to publication through code, UI/UX design, AI, storytelling, and book publishing.
+From concept to publication, I bring together code, UI/UX design, AI, storytelling, and publishing.
 
-This is my learning roadmap.
+
 
 ### 🎯 2027 FOCUS
 
@@ -21,7 +22,7 @@ This is my learning roadmap.
 
 # 🧩 Projects In Development
 
-### 01 — PUBLISHING
+### 01 - PUBLISHING
 
 ### Flying Sandal
 Children's Publishing · Illustrated Editions · Editorial Projects · Digital Publishing · Marketing
@@ -29,7 +30,7 @@ Children's Publishing · Illustrated Editions · Editorial Projects · Digital P
 ### The Adventures of Thomas Cartwright
 Historical Detective Fiction Series
 
-### 02 — DIGITAL PRODUCTS
+### 02 - DIGITAL PRODUCTS
 
 ### Flying Sandal Digital Platform
 Website · Mobile App · Product Design · UX/UI · Development
@@ -37,7 +38,7 @@ Website · Mobile App · Product Design · UX/UI · Development
 ### Mr Nose — Perfume Adviser
 Web App · Mobile App · Product Design · UX/UI · Development
 
-### 03 — AI DEVELOPMENT
+### 03 - AI DEVELOPMENT
 
 ### AI Assistants & Agents for Publishing Workflows
 LLM Applications · AI Agents · Agentic Workflows · API Integrations · Automation
@@ -49,7 +50,13 @@ LLM Applications · AI Agents · Agentic Workflows · API Integrations · Automa
 
 
 # 💻 TECH STACK
-     
+
+This is my learning roadmap.
+
+
+---
+
+
 # 🧩 Product Design & Development 
 
 Turning ideas into products, from research and design through implementation.
